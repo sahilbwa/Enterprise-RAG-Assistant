@@ -1,0 +1,33 @@
+DISCLAIMER: This is a fictional document created for demonstration purposes only.
+
+Employee Handbook - Meridian Technologies
+
+Welcome to Meridian Technologies!
+
+1. Company Values
+At Meridian Technologies, our core values guide everything we do:
+- Innovation: We encourage creative thinking and continuous improvement.
+- Integrity: We act with honesty and transparency in all our dealings.
+- Collaboration: We believe that teamwork drives the best results.
+- Excellence: We strive for the highest quality in our products and services.
+
+2. Employee Responsibilities
+Employees are expected to:
+- Perform their duties to the best of their abilities.
+- Respect colleagues, clients, and partners.
+- Adhere to all company policies and procedures.
+- Protect confidential company information.
+
+3. Workplace Policies
+- Dress Code: The dress code is 'smart casual.' On days with client meetings, business professional attire is required.
+- Communication: We use Slack for internal messaging and Email for formal/external communication. Expected response time during working hours is within 4 hours.
+- Conflict Resolution: We encourage resolving conflicts directly and respectfully. If a resolution cannot be reached, employees should involve their immediate supervisor or HR.
+
+4. Professional Development
+We invest in our team's growth. Each employee is allocated an annual learning budget of $2000, which can be used for courses, certifications, conferences, or books related to their role.
+
+5. Performance Reviews
+Performance reviews are conducted quarterly. These sessions are designed to provide constructive feedback, discuss career progression, and set goals for the upcoming quarter. Annual salary reviews occur in January.
+
+6. Code of Conduct
+Harassment, discrimination, or bullying of any kind will not be tolerated and may lead to immediate termination.
